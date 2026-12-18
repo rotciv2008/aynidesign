@@ -92,7 +92,6 @@ export const benefits = [
   }
 ];
 
-// 7 primeros ítems prioritarios mostrados en tarjetas pequeñas con ícono verde
 export const includesTop = [
   "Diseño profesional y personalizado.",
   "Adaptación responsive para celulares, tablets y computadores.",
@@ -103,7 +102,6 @@ export const includesTop = [
   "Configuración de títulos SEO y meta descripciones."
 ];
 
-// Resto de ítems dentro de la lista desplegable
 export const includesExtra = [
   {
     category: "SEO técnico y optimización para buscadores",

@@ -78,18 +78,6 @@ function setupMobileNav() {
   });
 }
 
-function setupMarquee() {
-  const track = document.getElementById("marquee-track");
-  if (!track || !track.firstElementChild) return;
-  const original = track.firstElementChild;
-  // Duplicar varias veces para que nunca quede en blanco en pantallas anchas
-  for (let i = 0; i < 3; i++) {
-    const clone = original.cloneNode(true);
-    clone.setAttribute("aria-hidden", "true");
-    track.appendChild(clone);
-  }
-}
-
 function createEl(tag, className, text) {
   const el = document.createElement(tag);
   if (className) el.className = className;
@@ -171,7 +159,6 @@ function renderFaqs() {
   if (!container) return;
   const frag = document.createDocumentFragment();
   faqs.forEach((item) => {
-    // Todas las preguntas frecuentes inician cerradas
     const details = createEl("details", "faq-item");
     details.appendChild(createEl("summary", "", item.question));
     const answerWrap = createEl("div", "faq-answer");
@@ -191,7 +178,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initAnalytics();
   setupContactLinks();
   setupMobileNav();
-  setupMarquee();
   renderProblems();
   renderServices();
   renderBenefits();

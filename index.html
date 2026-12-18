@@ -4,15 +4,16 @@
 MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
 [01] HEAD: SEO, favicon, Open Graph y JSON-LD Schema.org
 [02] HEADER: marca y navegación one-page
-[03] INICIO (Sección 1): Hero + foto S1S1_1.jpeg a la derecha + banner móvil con checks verdes
-[04] PROBLEMAS QUE RESOLVEMOS (Sección 2): contraste tipográfico + foto S2S1_1.jpg con bordes difuminados
-[05] SERVICIOS (Sección 3): portada con transparencia S3S1_1.jpg + viñetas + foto final S3S1_2.jpg
-[06] BENEFICIOS (Sección 4): tarjetas con títulos visibles
-[07] QUÉ INCLUYE (Sección 5): foto S5S1_1.jpg a la izquierda, 7 tarjetas verdes prioritarias + lista desplegable
-[08] PROCESO (Sección 6): foto tipo portada S6S1_1.png
-[09] PREGUNTAS FRECUENTES (Sección 7): acordeón desplegable (todas inician cerradas)
-[10] CONTACTO (Sección 8): CTAs y datos de atención
-[11] FOOTER: cierre visual elegante y enlaces
+[03] INICIO (Sección 1): Hero compacto sin franja desperdiciada + contraste tipográfico + S1S1_1.jpeg
+[04] BANNER MÓVIL: marquesina continua infinita (sin espacios vacíos) con checks verdes
+[05] PROBLEMAS QUE RESOLVEMOS (Sección 2): contraste tipográfico + foto S2S1_1.jpg con bordes difuminados
+[06] SERVICIOS (Sección 3): portada con transparencia S3S1_1.jpg + viñetas + foto final S3S1_2.jpg
+[07] BENEFICIOS (Sección 4): tarjetas con títulos visibles
+[08] QUÉ INCLUYE (Sección 5): título arriba ocupando todo el ancho + foto S5S1_1.jpg alineada con tarjetas verdes
+[09] PROCESO (Sección 6): foto S6S1_1.png ajustada a pantalla sin necesidad de scroll excesivo
+[10] PREGUNTAS FRECUENTES (Sección 7): acordeón desplegable (todas inician cerradas)
+[11] CONTACTO (Sección 8): CTAs y datos de atención
+[12] FOOTER: cierre visual elegante y enlaces
 -->
 <head>
   <meta charset="UTF-8">
@@ -119,7 +120,10 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
       <div class="container hero-grid">
         <div class="hero-content">
           <span class="eyebrow">Creadores de páginas web · Atención virtual · Latam</span>
-          <h1>Tu negocio merece una presencia digital profesional</h1>
+          <h1>
+            Tu negocio merece una
+            <span class="hero-highlight">presencia digital profesional</span>
+          </h1>
           <p class="hero-lead prose">
             Creamos y renovamos páginas web para pequeños negocios y profesionales que quieren mostrar lo que hacen, transmitir confianza y facilitar el contacto con sus clientes.
           </p>
@@ -162,14 +166,28 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
       </div>
     </section>
 
-    <!-- BANNER MÓVIL CONTINUO CON ÍCONO DE CHECK EN VERDE -->
+    <!-- [04] BANNER MÓVIL CONTINUO CON ÍCONO DE CHECK EN VERDE (SIN VACÍOS) -->
     <div class="marquee-banner" aria-label="Características destacadas">
-      <div class="marquee-track" id="marquee-track">
+      <div class="marquee-track">
         <div class="marquee-group">
           <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Sitios optimizados para Google</span>
           <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Diseño 100% personalizado</span>
           <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Costo-beneficio buenísimo</span>
           <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Entrega rápida</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Sitios optimizados para Google</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Diseño 100% personalizado</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Costo-beneficio buenísimo</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Entrega rápida</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item"><span class="check-green">✓</span> Sitios optimizados para Google</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Diseño 100% personalizado</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Costo-beneficio buenísimo</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Entrega rápida</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Sitios optimizados para Google</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Diseño 100% personalizado</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Costo-beneficio buenísimo</span>
+          <span class="marquee-item"><span class="check-green">✓</span> Entrega rápida</span>
         </div>
       </div>
     </div>
@@ -179,7 +197,7 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
     EDICIÓN: Los ítems se administran en js/content.js (problems).
     Foto S2S1_1.jpg a la derecha con bordes difuminados.
     -->
-    <section class="section section-light" id="problemas">
+    <section class="section section-editorial" id="problemas">
       <div class="container problems-layout">
         <div class="problems-content">
           <div class="section-header">
@@ -246,7 +264,7 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
     [SECCIÓN 4: BENEFICIOS]
     EDICIÓN: Las tarjetas se administran en js/content.js (benefits).
     -->
-    <section class="section section-light" id="beneficios">
+    <section class="section section-slate" id="beneficios">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">Beneficios</span>
@@ -262,61 +280,63 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
 
     <!--
     [SECCIÓN 5: QUÉ INCLUYE]
-    EDICIÓN: Foto S5S1_1.jpg a la izquierda y texto a la derecha.
-    Los 7 ítems prioritarios y la lista desplegable se administran en js/content.js (includesTop y includesExtra).
+    EDICIÓN: Título arriba ocupando todo el ancho de la pantalla.
+    Debajo: foto S5S1_1.jpg a la izquierda alineada con las 7 tarjetas verdes y desplegable a la derecha.
     -->
-    <section class="section section-surface" id="incluye">
-      <div class="container includes-layout">
-        <div class="includes-media">
-          <div class="includes-image-frame">
-            <img
-              src="assets/images/S5S1_1.jpg"
-              alt="Tu página web lista para funcionar"
-              loading="lazy"
-            >
-          </div>
+    <section class="section section-editorial" id="incluye">
+      <div class="container">
+        <div class="section-header section-header-full">
+          <span class="section-kicker">Qué incluye</span>
+          <h2>TU PÁGINA WEB LISTA PARA FUNCIONAR</h2>
+          <p class="section-lead">
+            Todo lo necesario para tener una presencia digital profesional
+          </p>
         </div>
 
-        <div class="includes-content">
-          <div class="section-header">
-            <span class="section-kicker">Qué incluye</span>
-            <h2>TU PÁGINA WEB LISTA PARA FUNCIONAR</h2>
-            <p class="section-lead prose">
-              Todo lo necesario para tener una presencia digital profesional
-            </p>
+        <div class="includes-layout">
+          <div class="includes-media">
+            <div class="includes-image-frame">
+              <img
+                src="assets/images/S5S1_1.jpg"
+                alt="Tu página web lista para funcionar"
+                loading="lazy"
+              >
+            </div>
           </div>
 
-          <div class="includes-top-grid" id="includes-top-grid"></div>
+          <div class="includes-content">
+            <div class="includes-top-grid" id="includes-top-grid"></div>
 
-          <details class="includes-dropdown" id="includes-dropdown">
-            <summary>Ver todos los detalles técnicos y categorías incluidas</summary>
-            <div class="includes-extra-body" id="includes-extra-body"></div>
-          </details>
+            <details class="includes-dropdown" id="includes-dropdown">
+              <summary>Ver todos los detalles técnicos y categorías incluidas</summary>
+              <div class="includes-extra-body" id="includes-extra-body"></div>
+            </details>
+          </div>
         </div>
       </div>
     </section>
 
     <!--
     [SECCIÓN 6: PROCESO]
-    EDICIÓN: Foto S6S1_1.png presentada tipo portada.
+    EDICIÓN: Foto S6S1_1.png ajustada a una altura cómoda para verse completa sin scroll excesivo.
     -->
     <section class="section section-process" id="proceso">
       <div class="container">
-        <div class="section-header section-header-light">
+        <div class="section-header section-header-light process-header">
           <span class="section-kicker kicker-orange">Proceso</span>
           <h2>ASÍ DE FÁCIL ES TENER TU PÁGINA WEB</h2>
           <p class="section-lead-light prose">
             Nosotros nos encargamos del proceso, tú nos cuentas sobre tu negocio
           </p>
         </div>
-      </div>
 
-      <div class="process-cover-wrap">
-        <img
-          src="assets/images/S6S1_1.png"
-          alt="Proceso fácil para crear tu página web"
-          loading="lazy"
-        >
+        <div class="process-cover-wrap">
+          <img
+            src="assets/images/S6S1_1.png"
+            alt="Proceso fácil para crear tu página web"
+            loading="lazy"
+          >
+        </div>
       </div>
     </section>
 
@@ -324,7 +344,7 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
     [SECCIÓN 7: PREGUNTAS FRECUENTES]
     EDICIÓN: Las preguntas se administran en js/content.js (faqs). Todas inician cerradas.
     -->
-    <section class="section section-light" id="faq">
+    <section class="section section-slate" id="faq">
       <div class="container faq-layout">
         <div class="section-header">
           <span class="section-kicker">Preguntas frecuentes</span>
@@ -403,7 +423,7 @@ MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
     </section>
   </main>
 
-  <!-- [11] FOOTER -->
+  <!-- [12] FOOTER -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
