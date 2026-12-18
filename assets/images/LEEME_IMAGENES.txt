@@ -1,0 +1,7 @@
+Coloca aquí las siguientes imágenes con estos nombres exactos:
+- S1S1_1.jpeg
+- S2S1_1.jpg
+- S3S1_1.jpg
+- S3S1_2.jpg
+- S5S1_1.jpg
+- S6S1_1.png

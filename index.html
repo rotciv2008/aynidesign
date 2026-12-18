@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--
+MAPA DEL SITIO — AYNI DISEÑO WEB (One-Page)
+[01] HEAD: SEO, favicon, Open Graph y JSON-LD Schema.org
+[02] HEADER: marca y navegación one-page
+[03] INICIO (Sección 1): Hero + foto S1S1_1.jpeg a la derecha + banner móvil con checks verdes
+[04] PROBLEMAS QUE RESOLVEMOS (Sección 2): contraste tipográfico + foto S2S1_1.jpg con bordes difuminados
+[05] SERVICIOS (Sección 3): portada con transparencia S3S1_1.jpg + viñetas + foto final S3S1_2.jpg
+[06] BENEFICIOS (Sección 4): tarjetas con títulos visibles
+[07] QUÉ INCLUYE (Sección 5): foto S5S1_1.jpg a la izquierda, 7 tarjetas verdes prioritarias + lista desplegable
+[08] PROCESO (Sección 6): foto tipo portada S6S1_1.png
+[09] PREGUNTAS FRECUENTES (Sección 7): acordeón desplegable (todas inician cerradas)
+[10] CONTACTO (Sección 8): CTAs y datos de atención
+[11] FOOTER: cierre visual elegante y enlaces
+-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AYNI DISEÑO WEB | Diseño y Creación de Páginas Web en Latam</title>
+  <meta name="description" content="Creamos y renovamos páginas web profesionales para pequeños negocios, emprendedores y profesionales en Latam. Atención virtual, diseño adaptable y SEO técnico.">
+  <meta name="robots" content="index, follow">
+
+  <!-- TODO [PENDIENTE CLIENTE]: Descomentar y asignar dominio oficial antes de publicar -->
+  <!-- <link rel="canonical" href="https://tudominio.com/"> -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="AYNI DISEÑO WEB | Diseño y Creación de Páginas Web">
+  <meta property="og:description" content="Soluciones web profesionales, modernas y accesibles para pequeños negocios y profesionales en Latam.">
+  <meta property="og:image" content="assets/images/S1S1_1.jpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AYNI DISEÑO WEB | Diseño y Creación de Páginas Web">
+  <meta name="twitter:description" content="Soluciones web profesionales, modernas y accesibles para pequeños negocios y profesionales en Latam.">
+
+  <!-- Favicon SVG acorde a la paleta elegante/corporativa -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000000'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23E60000' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23FFFFFC' font-family='Arial, sans-serif' font-weight='800' font-size='32'%3EA%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografías (máximo 2 familias) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Datos estructurados Schema.org (solo datos confirmados) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "AYNI DISEÑO WEB",
+    "description": "Diseño y creación de páginas web, rediseño de sitios existentes y optimización web para pequeños negocios, emprendedores, profesionales independientes y empresas.",
+    "areaServed": "Latin America",
+    "telephone": "+573002000500",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "13:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- [02] HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="AYNI DISEÑO WEB - Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">AYNI <span>DISEÑO WEB</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#problemas">Problemas</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#incluye">Qué incluye</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!--
+    [SECCIÓN 1: INICIO]
+    EDICIÓN: Imagen principal ubicada en assets/images/S1S1_1.jpeg (lado derecho).
+    Enlaces de WhatsApp centralizados en js/config.js.
+    -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Creadores de páginas web · Atención virtual · Latam</span>
+          <h1>Tu negocio merece una presencia digital profesional</h1>
+          <p class="hero-lead prose">
+            Creamos y renovamos páginas web para pequeños negocios y profesionales que quieren mostrar lo que hacen, transmitir confianza y facilitar el contacto con sus clientes.
+          </p>
+          <p class="hero-sub prose">
+            Diseños profesionales, adaptables a celulares y computadores, con optimización para buscadores y sin grandes inversiones.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary" data-track="click_cta_hero">
+              Quiero mi página web
+            </a>
+            <a
+              href="https://wa.me/573002000500"
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+              data-wa-message="Hola AYNI DISEÑO WEB, quiero hablar por WhatsApp sobre mi página web."
+              data-link-location="hero"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2Zm5.8 14.21c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+              </svg>
+              Hablar por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/S1S1_1.jpeg"
+              alt="AYNI DISEÑO WEB - Creación y renovación de páginas web profesionales"
+              width="720"
+              height="720"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER MÓVIL CONTINUO CON ÍCONO DE CHECK EN VERDE -->
+    <div class="marquee-banner" aria-label="Características destacadas">
+      <div class="marquee-track" id="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Sitios optimizados para Google</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Diseño 100% personalizado</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Costo-beneficio buenísimo</span>
+          <span class="marquee-item"><span class="check-green" aria-hidden="true">✓</span> Entrega rápida</span>
+        </div>
+      </div>
+    </div>
+
+    <!--
+    [SECCIÓN 2: PROBLEMAS QUE RESOLVEMOS]
+    EDICIÓN: Los ítems se administran en js/content.js (problems).
+    Foto S2S1_1.jpg a la derecha con bordes difuminados.
+    -->
+    <section class="section section-light" id="problemas">
+      <div class="container problems-layout">
+        <div class="problems-content">
+          <div class="section-header">
+            <span class="section-kicker">Problemas que resolvemos</span>
+            <h2>¿TE IDENTIFICAS CON ALGUNA DE ESTAS SITUACIONES?</h2>
+            <p class="section-lead prose">
+              Tu negocio puede estar perdiendo oportunidades por no tener una buena presencia digital
+            </p>
+          </div>
+
+          <div class="problems-list" id="problems-list"></div>
+        </div>
+
+        <div class="problems-media">
+          <div class="feathered-image-wrap">
+            <img
+              src="assets/images/S2S1_1.jpg"
+              alt="Negocio con retos de presencia digital"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 3: SERVICIOS]
+    EDICIÓN: Los servicios se administran en js/content.js (services).
+    Foto S3S1_1.jpg como portada con transparencia (mayor visibilidad a la derecha).
+    Foto S3S1_2.jpg ubicada al final de la sección.
+    -->
+    <section class="section section-services" id="servicios">
+      <div class="services-bg-media" aria-hidden="true">
+        <img src="assets/images/S3S1_1.jpg" alt="" loading="lazy">
+      </div>
+      <div class="services-bg-scrim" aria-hidden="true"></div>
+
+      <div class="container services-inner">
+        <div class="services-copy">
+          <div class="section-header section-header-light">
+            <span class="section-kicker kicker-orange">Servicios</span>
+            <h2>¿CÓMO PODEMOS AYUDARTE?</h2>
+            <p class="section-lead-light prose">
+              Soluciones web para cada etapa de tu negocio
+            </p>
+          </div>
+
+          <ul class="services-bullets" id="services-list"></ul>
+        </div>
+      </div>
+
+      <div class="container services-bottom-media">
+        <figure class="services-feature-figure">
+          <img
+            src="assets/images/S3S1_2.jpg"
+            alt="Soluciones de diseño y optimización web - AYNI DISEÑO WEB"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 4: BENEFICIOS]
+    EDICIÓN: Las tarjetas se administran en js/content.js (benefits).
+    -->
+    <section class="section section-light" id="beneficios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Beneficios</span>
+          <h2>MUCHO MÁS QUE UNA PÁGINA BONITA</h2>
+          <p class="section-lead prose">
+            Una presencia digital que trabaja para tu negocio
+          </p>
+        </div>
+
+        <div class="benefits-grid" id="benefits-grid"></div>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 5: QUÉ INCLUYE]
+    EDICIÓN: Foto S5S1_1.jpg a la izquierda y texto a la derecha.
+    Los 7 ítems prioritarios y la lista desplegable se administran en js/content.js (includesTop y includesExtra).
+    -->
+    <section class="section section-surface" id="incluye">
+      <div class="container includes-layout">
+        <div class="includes-media">
+          <div class="includes-image-frame">
+            <img
+              src="assets/images/S5S1_1.jpg"
+              alt="Tu página web lista para funcionar"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <div class="includes-content">
+          <div class="section-header">
+            <span class="section-kicker">Qué incluye</span>
+            <h2>TU PÁGINA WEB LISTA PARA FUNCIONAR</h2>
+            <p class="section-lead prose">
+              Todo lo necesario para tener una presencia digital profesional
+            </p>
+          </div>
+
+          <div class="includes-top-grid" id="includes-top-grid"></div>
+
+          <details class="includes-dropdown" id="includes-dropdown">
+            <summary>Ver todos los detalles técnicos y categorías incluidas</summary>
+            <div class="includes-extra-body" id="includes-extra-body"></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 6: PROCESO]
+    EDICIÓN: Foto S6S1_1.png presentada tipo portada.
+    -->
+    <section class="section section-process" id="proceso">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-kicker kicker-orange">Proceso</span>
+          <h2>ASÍ DE FÁCIL ES TENER TU PÁGINA WEB</h2>
+          <p class="section-lead-light prose">
+            Nosotros nos encargamos del proceso, tú nos cuentas sobre tu negocio
+          </p>
+        </div>
+      </div>
+
+      <div class="process-cover-wrap">
+        <img
+          src="assets/images/S6S1_1.png"
+          alt="Proceso fácil para crear tu página web"
+          loading="lazy"
+        >
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 7: PREGUNTAS FRECUENTES]
+    EDICIÓN: Las preguntas se administran en js/content.js (faqs). Todas inician cerradas.
+    -->
+    <section class="section section-light" id="faq">
+      <div class="container faq-layout">
+        <div class="section-header">
+          <span class="section-kicker">Preguntas frecuentes</span>
+          <h2>Lo que necesitas saber</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN 8: CONTACTO]
+    EDICIÓN: WhatsApp y horarios centralizados en js/config.js.
+    TODO [PENDIENTE CLIENTE]: Confirmar si el WhatsApp final es 300 200 0500 (Sección 2) o 300 200 0000 (Sección 8).
+    -->
+    <section class="section section-contact" id="contacto">
+      <div class="container contact-card">
+        <div class="contact-copy">
+          <span class="section-kicker kicker-orange">Contacto</span>
+          <h2>Es momento de darle a tu negocio la presencia digital que merece</h2>
+          <p class="prose">
+            Ya sea que necesites una página web desde cero, renovar la que tienes o mejorar su funcionamiento, podemos ayudarte.
+          </p>
+          <p class="prose contact-emphasis">
+            Cuéntanos sobre tu negocio y encontremos la solución adecuada.
+          </p>
+
+          <div class="contact-actions">
+            <a
+              href="https://wa.me/573002000500"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+              data-wa-message="Hola AYNI DISEÑO WEB, quiero solicitar mi página web."
+              data-link-location="contacto_solicitar"
+            >
+              Solicitar mi página web
+            </a>
+            <a
+              href="https://wa.me/573002000500"
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+              data-wa-message="Hola AYNI DISEÑO WEB, quiero hablar por WhatsApp."
+              data-link-location="contacto_whatsapp"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2Zm5.8 14.21c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+              </svg>
+              Hablar por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-label">WhatsApp</span>
+            <strong data-site-phone-display>300 200 0500</strong>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Modalidad de atención</span>
+            <strong>Solo virtual</strong>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Zona de cobertura</span>
+            <strong>Latam</strong>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Horarios de atención</span>
+            <strong data-site-hours>Lunes a viernes de 8:00 a.m. a 6:00 p.m. · Sábados de 8:00 a.m. a 1:00 p.m.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- [11] FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#inicio" class="brand">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text">AYNI <span>DISEÑO WEB</span></span>
+        </a>
+        <p class="footer-desc">
+          Creadores de páginas web para pequeños negocios, emprendedores, profesionales independientes y empresas en Latam.
+        </p>
+      </div>
+
+      <div>
+        <h3>Secciones</h3>
+        <ul class="footer-links">
+          <li><a href="#problemas">Problemas que resolvemos</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#incluye">Qué incluye</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contacto</h3>
+        <ul class="footer-links">
+          <li>
+            <a
+              href="https://wa.me/573002000500"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-whatsapp-link
+              data-link-location="footer"
+            >
+              WhatsApp: <span data-site-phone-display>300 200 0500</span>
+            </a>
+          </li>
+          <li>Atención: Solo virtual</li>
+          <li>Cobertura: Latam</li>
+          <li>Lun–Vie: 8:00 a.m. – 6:00 p.m.</li>
+          <li>Sáb: 8:00 a.m. – 1:00 p.m.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> AYNI DISEÑO WEB. Todos los derechos reservados.</p>
+      <p>Atención virtual · Latam</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="https://wa.me/573002000500"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Hablar por WhatsApp con AYNI DISEÑO WEB"
+    data-whatsapp-link
+    data-wa-message="Hola AYNI DISEÑO WEB, quiero información sobre diseño web."
+    data-link-location="floating_button"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.86 9.86 0 0 0 12.04 2Zm5.8 14.21c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+    </svg>
+  </a>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

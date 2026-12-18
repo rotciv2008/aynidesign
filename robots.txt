@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO [PENDIENTE CLIENTE]: Reemplazar con el dominio definitivo al publicar
+# Sitemap: https://tudominio.com/sitemap.xml
